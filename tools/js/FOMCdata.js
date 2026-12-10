@@ -20,9 +20,9 @@ FOMCev = [ ['When', 'Event'],
 	['04/29/2026', 'FOMC maintained the Federal funds rate at a range of 3.50% to 3.75%.'],
 	['06/17/2026', 'FOMC maintained the Federal funds rate at a range of 3.50% to 3.75%.'],
 	['07/29/2026', 'FOMC maintained the Federal funds rate at a range of 3.50% to 3.75%.'],
-	['09/16/2025', 'FOMC raised the Federal funds rate by 25 bps to a range of 3.75% to 4.00%.'],
+	['09/16/2026', 'FOMC raised the Federal funds rate by 25 bps to a range of 3.75% to 4.00%.'],
 	['10/28/2026', 'FOMC maintained the Federal funds rate at a range of 3.75% to 4.00%.'],
-	['12/09/2025', 'FOMC raised the Federal funds rate by 25 bps to a range of 4.00% to 4.25%.'],
+	['12/09/2026', 'FOMC raised the Federal funds rate by 25 bps to a range of 4.00% to 4.25%.'],
 	];
 
 FOMCfr = [ ['Date', 'Rate'],
